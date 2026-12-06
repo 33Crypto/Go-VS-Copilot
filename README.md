@@ -32,3 +32,7 @@ In my ServiceDefinition config I have a CloudConnectionString. This has to be pa
 Further Architectural Options
 
 I favour Uncle Bob's Clean Architecture and as such I wouldn't expose my Repository classes to other modules. I would wrap them in a further service layer that would receive and pass back Model objects. Cloud Table Storage is much more flexible than relational database storage but you have to think about it quite differently and the structure of your code will be very different to what you may be used to.
+
+## VS Code and Lockcode tooling
+
+This repository remains a C# Azure Table Storage sample. Its `.vscode` workspace provides tasks for the Go-based `go-lock33id` command catalog/validator and `lockcode-lint` from [33Crypto/Lockcode](https://github.com/33Crypto/Lockcode). Build those tools from an authorized Lockcode checkout and add them to `PATH` before running the tasks. See [docs/LOCKCODE-VSCODE.md](docs/LOCKCODE-VSCODE.md).

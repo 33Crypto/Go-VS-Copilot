@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Lockcode: list confirmed commands",
+      "type": "process",
+      "command": "go-lock33id",
+      "args": ["list"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Lockcode: validate #Go(tool)",
+      "type": "process",
+      "command": "go-lock33id",
+      "args": ["validate", "#Go(tool)"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Lockcode: lint workspace",
+      "type": "process",
+      "command": "lockcode-lint",
+      "args": ["."],
+      "problemMatcher": []
+    }
+  ]
+}
